@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>STUDENT PROFILE</title>
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f2f2f2;
+        }
+
+        header {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            display: flex;
+            height: 70vh;
+        }
+
+        .left, .right {
+            width: 50%;
+            padding: 20px;
+        }
+
+        .left {
+            background: #ecf0f1;
+            text-align: center;
+        }
+
+        .left img {
+            width: 200px;
+            height: 200px;
+            border-radius: 100%;
+            margin-bottom: 15px;
+        }
+
+        .right {
+            background: #ffffff;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            border: 1px solid #333;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background: #3498db;
+            color: white;
+        }
+
+        .links {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .links a {
+            display: inline-block;
+            margin: 10px;
+            padding: 10px 20px;
+            background: #27ae60;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .links a:hover {
+            background: #1e8449;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Top Heading -->
+    <header>
+        <h1>STUDENT PROFILE</h1>
+    </header>
+
+    <!-- Split Section -->
+    <div class="container">
+
+        <!-- Left Side -->
+        <div class="left">
+            <img src="student photo.jpeg" alt="Student Photo">
+
+            <h2>GOVARDHAN</h2>
+            <p><b>Register No:</b> 711523BEC031</p>
+            <p><b>Batch:</b> 2023–2027</p>
+        </div>
+
+        <!-- Right Side -->
+        <div class="right">
+            <h2>Semester Marks</h2>
+
+            <table>
+                <tr>
+                    <th>Semester</th>
+                    <th>GPA</th>
+                </tr>
+                <tr>
+                    <td>Sem 1</td>
+                    <td>8.11</td>
+                </tr>
+                <tr>
+                    <td>Sem 2</td>
+                    <td>8.57</td>
+                </tr>
+                <tr>
+                    <td>Sem 3</td>
+                    <td>8.68</td>
+                </tr>
+                <tr>
+                    <td>Sem 4</td>
+                    <td>8.21</td>
+                </tr>
+            </table>
+        </div>
+
+    </div>
+
+    <!-- Bottom Links -->
+    <div class="links">
+        <a href="student resume.jpeg" target="_blank">View Resume</a>
+        <a href="selfintrovideo.mp4" target="_blank">Self-Intro Video</a>
+    </div>
+
+</body>
+</html>
